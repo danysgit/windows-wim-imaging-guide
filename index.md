@@ -95,17 +95,110 @@ code {
   color: var(--code-text);
 }
 
+.highlighter-rouge,
+.highlight {
+  background: var(--code-bg) !important;
+  color: var(--code-text) !important;
+}
+
 pre {
   overflow-x: auto;
   padding: 1rem;
   border: 1px solid var(--border);
   border-radius: 6px;
-  background: var(--code-bg);
+  background: var(--code-bg) !important;
+  color: var(--code-text) !important;
+}
+
+pre.highlight,
+.highlight pre,
+.highlighter-rouge pre {
+  background: var(--code-bg) !important;
+  color: var(--code-text) !important;
 }
 
 pre code {
   padding: 0;
   background: transparent;
+  color: inherit;
+}
+
+.highlight code,
+.highlight span {
+  background: transparent !important;
+}
+
+html[data-theme="dark"] .highlight span {
+  color: var(--code-text) !important;
+}
+
+html[data-theme="dark"] .highlight .c,
+html[data-theme="dark"] .highlight .cm,
+html[data-theme="dark"] .highlight .c1,
+html[data-theme="dark"] .highlight .cs {
+  color: #8b949e !important;
+}
+
+html[data-theme="dark"] .highlight .k,
+html[data-theme="dark"] .highlight .kc,
+html[data-theme="dark"] .highlight .kd,
+html[data-theme="dark"] .highlight .kn,
+html[data-theme="dark"] .highlight .kp,
+html[data-theme="dark"] .highlight .kr,
+html[data-theme="dark"] .highlight .kt {
+  color: #ff7b72 !important;
+}
+
+html[data-theme="dark"] .highlight .s,
+html[data-theme="dark"] .highlight .sb,
+html[data-theme="dark"] .highlight .sc,
+html[data-theme="dark"] .highlight .sd,
+html[data-theme="dark"] .highlight .s1,
+html[data-theme="dark"] .highlight .s2,
+html[data-theme="dark"] .highlight .se,
+html[data-theme="dark"] .highlight .sh,
+html[data-theme="dark"] .highlight .si,
+html[data-theme="dark"] .highlight .sx {
+  color: #a5d6ff !important;
+}
+
+html[data-theme="dark"] .highlight .m,
+html[data-theme="dark"] .highlight .mf,
+html[data-theme="dark"] .highlight .mh,
+html[data-theme="dark"] .highlight .mi,
+html[data-theme="dark"] .highlight .il {
+  color: #79c0ff !important;
+}
+
+html[data-theme="dark"] .highlight .n,
+html[data-theme="dark"] .highlight .na,
+html[data-theme="dark"] .highlight .nb,
+html[data-theme="dark"] .highlight .nc,
+html[data-theme="dark"] .highlight .nd,
+html[data-theme="dark"] .highlight .ne,
+html[data-theme="dark"] .highlight .nf,
+html[data-theme="dark"] .highlight .nl,
+html[data-theme="dark"] .highlight .nn,
+html[data-theme="dark"] .highlight .nx {
+  color: #d2a8ff !important;
+}
+
+html[data-theme="dark"] .highlight .nv,
+html[data-theme="dark"] .highlight .vc,
+html[data-theme="dark"] .highlight .vg,
+html[data-theme="dark"] .highlight .vi {
+  color: #79c0ff !important;
+}
+
+html[data-theme="dark"] .highlight .o,
+html[data-theme="dark"] .highlight .ow,
+html[data-theme="dark"] .highlight .p {
+  color: #c9d1d9 !important;
+}
+
+html[data-theme="dark"] .highlight .err {
+  color: #ffdcd7 !important;
+  background: #67060c !important;
 }
 
 table {
