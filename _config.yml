@@ -1,0 +1,2 @@
+title: VM-Based Windows WIM Imaging Guide for Administrators
+description: Technical guide for building and deploying Windows 11 WIM images with Hyper-V, Sysprep, Windows PE, DISM, and Active Directory.
