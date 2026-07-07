@@ -1,0 +1,35 @@
+# Generated image artifacts
+*.wim
+*.swm
+*.iso
+*.vhd
+*.vhdx
+
+# Installer payloads and vendor packages
+*.exe
+*.msi
+*.msix
+*.appx
+*.cab
+
+# Local ImageBuild payloads that should not be committed
+ImageBuild/Drivers/**/*
+!ImageBuild/Drivers/**/
+!ImageBuild/Drivers/**/.gitkeep
+ImageBuild/Images/**/*
+!ImageBuild/Images/.gitkeep
+ImageBuild/Installers/**/*
+!ImageBuild/Installers/.gitkeep
+ImageBuild/Logs/**/*
+!ImageBuild/Logs/.gitkeep
+ImageBuild/Mount/**/*
+!ImageBuild/Mount/.gitkeep
+ImageBuild/WinPE/**/*
+!ImageBuild/WinPE/.gitkeep
+
+# Sensitive deployment configuration
+ImageBuild/PostSetup/MachineInstallers.json
+ImageBuild/PostSetup/Config/DomainJoin.json
+ImageBuild/PostSetup/Config/DomainJoinCredential.json
+ImageBuild/PostSetup/Config/DomainJoinCredential.xml
+ImageBuild/PostSetup/Config/OfflineDomainJoinBlob.txt

@@ -1,0 +1,14 @@
+{
+  "Apps": [
+    {
+      "Name": "Example MSI App",
+      "Path": "Installers\\ExampleApp\\ExampleApp.msi",
+      "Arguments": "/qn /norestart"
+    },
+    {
+      "Name": "Example EXE Agent",
+      "Path": "Installers\\ExampleAgent\\Setup.exe",
+      "Arguments": "/quiet /norestart"
+    }
+  ]
+}

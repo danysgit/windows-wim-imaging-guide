@@ -6,6 +6,7 @@ Scope: Windows 11 Pro and Enterprise image build and USB deployment using Hyper-
 ## Index
 
 - [Summary](#summary)
+- [Script Bundle](#script-bundle)
 - [Prerequisites](#prerequisites)
 - [Planning Checklist](#planning-checklist)
 - [Phase 1: Prepare the Technician PC](#phase-1-prepare-the-technician-pc)
@@ -44,6 +45,18 @@ The high-level process is:
 11. Complete OOBE or automated setup, run post-setup tasks, complete the Active Directory join, validate drivers and applications, and record image version/hash.
 
 The approach uses a WIM because WIM deployment is flexible, file-based, hardware-tolerant when drivers are managed correctly, and easy to service with standard Microsoft tooling.
+
+## Script Bundle
+
+This repository includes an `ImageBuild` folder that mirrors the `C:\ImageBuild` working structure used throughout this paper.
+
+- `ImageBuild\Scripts` contains technician-side capture and USB build scripts.
+- `ImageBuild\PostSetup` contains scripts that are staged into the deployed Windows image and run after first boot/logon.
+- `ImageBuild\UsbContent\Imaging` contains the WinPE menu and deployment scripts.
+- `ImageBuild\UsbContent\Imaging\unattend` contains the sample answer file.
+- `ImageBuild\Drivers`, `ImageBuild\Images`, `ImageBuild\Installers`, `ImageBuild\Logs`, and `ImageBuild\WinPE` are placeholder folders for local payloads and generated files.
+
+Copy the contents of the repository's `ImageBuild` folder to `C:\ImageBuild` on the technician PC before following the build steps. Review the `.example` files under `ImageBuild\PostSetup` and rename only the templates that apply to the deployment.
 
 ## Prerequisites
 

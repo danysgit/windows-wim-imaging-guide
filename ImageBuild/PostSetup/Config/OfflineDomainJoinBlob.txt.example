@@ -1,0 +1,4 @@
+Generate this file per target computer with djoin.exe.
+
+Do not use this placeholder as a real offline domain join blob.
+Do not commit real offline domain join blobs to source control.

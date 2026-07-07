@@ -1,0 +1,5 @@
+{
+  "Enabled": true,
+  "DomainName": "contoso.com",
+  "OUPath": "OU=Workstations,DC=contoso,DC=com"
+}
